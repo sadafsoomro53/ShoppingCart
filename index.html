@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Add To Cart System</title>
+
+  <!-- Link external CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Add To Cart System</h1>
+
+  <!-- Product List Section -->
+  <section class="product-list"> 
+    <h2>Stainless Jewellery</h2>
+
+    <div class="product">
+      <img src="/images/necklace.webp" alt="stainless steel necklace" width="200" height="200">
+      <span>Stainless Steel Necklace - $20</span>
+      <form onsubmit="addToCart('stainless steel necklace', 20, parseInt(document.getElementById('qty-necklace').value)); return false;">
+        <input type="number" id="qty-necklace" min="1" value="1" required>
+        <button type="submit">Add to Cart</button>
+      </form>
+    </div>
+
+    <div class="product">
+      <img src="/images/heart pandent.jpeg" alt="heart pendant" width="200" height="200">
+      <span>Heart Pendant - $15</span>
+      <form onsubmit="addToCart('heart pendant', 15, parseInt(document.getElementById('qty-pendant').value)); return false;">
+        <input type="number" id="qty-pendant" min="1" value="1" required>
+        <button type="submit">Add to Cart</button>
+      </form>
+    </div>
+
+    <div class="product">
+      <img src="/images/ring.webp" alt="stainless steel ring" width="200" height="200">
+      <span>Stainless Steel Ring - $10</span>
+      <form onsubmit="addToCart('stainless steel ring', 10, parseInt(document.getElementById('qty-ring').value)); return false;">
+        <input type="number" id="qty-ring" min="1" value="1" required>
+        <button type="submit">Add to Cart</button>
+      </form>
+    </div>
+
+    <div class="product">
+      <img src="/images/stainless bangle.jpg" alt="stainless steel bangle" width="200" height="200">
+      <span>Stainless Steel Bangle - $25</span>
+      <form onsubmit="addToCart('stainless steel bangle', 25, parseInt(document.getElementById('qty-bangle').value)); return false;">
+        <input type="number" id="qty-bangle" min="1" value="1" required>
+        <button type="submit">Add to Cart</button>
+      </form>
+    </div>
+  </section>  
+
+  <!-- Cart Section -->
+  <div class="cart">
+    <h2>Cart</h2>
+    <table id="cartTable">
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Price ($)</th>
+          <th>Quantity</th>
+          <th>Total ($)</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <div class="total" id="totalPrice">Total: $0</div>
+  </div>
+
+  <!-- Link external JS file -->
+  <script src="script.js"></script>
+</body>
+</html>
